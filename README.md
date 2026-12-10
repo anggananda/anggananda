@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/badge/Gmail-333333?style=flat-square&logo=gmail&logoColor=red" />
   </a>
   &nbsp;
-  <a href="https://dwianggaportfolio.vercel.app/" target="_blank">
+  <a href="https://dwiangga.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=todoist&logoColor=white" />
   </a>
   &nbsp;
